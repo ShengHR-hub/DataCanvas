@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(node ws-server.js)",
+      "Bash(npm info *)",
+      "Bash(node ws-server.cjs)",
+      "Bash(netstat -ano)",
+      "Bash(tasklist)",
+      "Bash(powershell.exe *)"
+    ]
+  }
+}
